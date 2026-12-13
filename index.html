@@ -796,8 +796,8 @@
     <div>
       <label for="apiModelSelect">Modell</label>
       <select id="apiModelSelect">
-        <option value="gemini-2.5-flash">gemini-2.5-flash (empfohlen)</option>
-        <option value="gemini-2.5-flash-lite">gemini-2.5-flash-lite (sehr schnell)</option>
+        <option value="gemini-3.5-flash">gemini-3.5-flash (empfohlen)</option>
+        <option value="gemini-3.5-flash-lite">gemini-3.5-flash-lite (sehr schnell)</option>
       </select>
     </div>
     <div class="row" style="justify-content:flex-end;">
@@ -2731,7 +2731,7 @@
      11. TAB 5: AI COACH & EXERCISE GENERATOR (GEMINI + OFFLINE)
      ========================================================= */
   function getApiKey() { return localStorage.getItem(STORAGE_KEYS.apiKey) || ''; }
-  function getApiModel() { return localStorage.getItem(STORAGE_KEYS.apiModel) || 'gemini-2.5-flash'; }
+  function getApiModel() { return localStorage.getItem(STORAGE_KEYS.apiModel) || 'gemini-3.5-flash'; }
 
   function updateAiModeNote() {
     const key = getApiKey();
